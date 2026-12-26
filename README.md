@@ -2,11 +2,19 @@
 
 A website for a medicine warehouse. Staff log in, see the stock on every rack in 3D, send medicine to pharmacies and add new stock.
 
-![Warehouse](docs/warehouse.jpg)
-
-![One rack](docs/rack.jpg)
+![Pharmacy Distribution on a laptop and a phone](docs/cover.jpg)
 
 **Built with:** React, Three.js, Node.js, Express and SQLite. The code was written with AI assistance (Claude).
+
+## Demo
+
+![Demo of Pharmacy Distribution](docs/demo.gif)
+
+## Logo and colours
+
+![Logo, font and colours](docs/brand.jpg)
+
+The logo file is `client/public/logo.svg`.
 
 ## Run it
 

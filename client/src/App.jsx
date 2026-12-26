@@ -44,7 +44,7 @@ export default function App() {
       <Warehouse medicines={medicines} selectedId={selectedId} orderCount={orders.length} onSelect={setSelectedId} />
       <main>
         <header>
-          <strong>Pharmacy Distribution</strong>
+          <strong className="brand"><img src="/logo.svg" alt="" />Pharmacy Distribution</strong>
           {token && <button className="link" onClick={logout}>Log out</button>}
         </header>
         {!token && <LoginForm onSubmit={login} />}

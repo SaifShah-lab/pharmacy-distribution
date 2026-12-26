@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <path fill="#7cc7b2" d="M32 5 57 18.500 32 32 7 18.500z"/>
+  <path fill="#17735d" d="M7 18.500 32 32v27L7 45.500z"/>
+  <path fill="#0e4a3c" d="M57 18.500 32 32v27l25-13.500z"/>
+  <path fill="#fff" transform="matrix(25 13.500 0 27 7 18.500)" d="M.4 .2h.2v.2h.2v.2h-.2v.2h-.2v-.2h-.2v-.2h.2z"/>
+</svg>
